@@ -1,0 +1,1 @@
+This is the semi-internal wiki for the Portal used in the [Music, Communication and Technology](http://www.uio.no/english/studies/programmes/mct-master/) Master's progrmame at NTNU and UiO.
