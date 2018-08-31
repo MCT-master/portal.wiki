@@ -6,5 +6,5 @@ How to change volume of XLR input:
 1. Push MENU button
 2. Roll knob until you get the menu "Audio Mixer"
 3. Push SET button
-4. Roll knob and choose XLR input level by pushing SET buttun
+4. Roll knob and choose XLR input level by pushing SET button
 5. Roll knob to set value
