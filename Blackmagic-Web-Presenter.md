@@ -1,5 +1,6 @@
-## Black Magic Box
-The [Blackmagic Web Presenter](https://www.blackmagicdesign.com/products/blackmagicwebpresenter) is used for simple streaming in MCT.
+The [Blackmagic Web Presenter](https://www.blackmagicdesign.com/products/blackmagicwebpresenter) is used for simple streaming in MCT. It "only" outputs 720p, but this can still be quite fine with a good input.
+
+## Audio settings.
 
 <img src="https://raw.githubusercontent.com/MCT-master/Portal/master/20180828_104752.jpg" width="350" height="200" /> 
 
