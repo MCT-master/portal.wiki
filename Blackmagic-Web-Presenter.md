@@ -1,4 +1,5 @@
 ## Black Magic Box
+The [Blackmagic Web Presenter](https://www.blackmagicdesign.com/products/blackmagicwebpresenter) is used for simple streaming in MCT.
 
 <img src="https://raw.githubusercontent.com/MCT-master/Portal/master/20180828_104752.jpg" width="350" height="200" /> 
 
