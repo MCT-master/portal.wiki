@@ -1,0 +1,1 @@
+We have a [Sony MCX-500](https://pro.sony/en_GB/products/portable-live-production/mcx-500) that can be used for quick live mixing of SDI and HDMI inputs.
