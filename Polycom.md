@@ -1,1 +1,25 @@
-Polycom
+# Polycom
+
+## Manual
+
+[Polycom manual](https://support.polycom.com/global/documents/support/setup_maintenance/products/video/hdx_ag.pdf)
+
+## How to restore configuration
+
+While the system is on, press and hold the restore button for at least 15 seconds. After 15 seconds, the system restarts and displays the setup wizard.
+
+**The following items are saved:**
+* Current software version
+* Option keys
+* Directory entries
+* CDR data and logs
+
+## How to perform a factory restore
+This operation completely erases the system's flash memory and reinstalls the software version and default configuration stored in its factory partition.
+
+**Procedure:**
+1. While the system is powered off, press and hold the power button.
+2. While holding the restore button, press the power button once.
+3. Keep holding the restore button for 5 more seconds, then release it.
+
+_During the factory restore process, the system displays the Polycom startup screen on component monitors. Other types of monitors will be blank. Do not power off the system during the factory restore process. The system restarts automatically when the process is complete._
