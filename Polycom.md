@@ -2,7 +2,7 @@
 
 ## Manual
 
-[Polycom manual](https://support.polycom.com/global/documents/support/setup_maintenance/products/video/hdx_ag.pdf)
+<img src="https://cdn3.volusion.com/2hew6.esfv2/v/vspfiles/photos/7200-23130-001-2.jpg?1527830524" width="350" height="200" /> 
 
 ## How to restore configuration
 
