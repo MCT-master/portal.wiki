@@ -10,5 +10,3 @@ How to change volume of XLR input:
 3. Push SET button
 4. Roll knob and choose XLR input level by pushing SET button
 5. Roll knob to set value
-
-fgtgsdgsd
