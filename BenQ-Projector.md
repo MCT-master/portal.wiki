@@ -1,1 +1,2 @@
-# BenQ Projector
+### Light settings
+
