@@ -16,8 +16,7 @@ _To end share mode press the red stop-button at the top of the screen_
 
 * Navigate to "Preferences" - "Audio" - uncheck the box where it says "automatically adjust microphones". This feature might cause your levels to go through the roof. 
 
-![Photo of Zoom mic settings](https://github.com/mct-master.github.io/assets/img/ZOOM_automic.jpg "Zoom mic settings")
-     
+![Photo of Zoom mic settings](https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/ZOOM_automic.jpg?raw=true "Zoom mic settings")
     
 
 
@@ -25,4 +24,4 @@ _To end share mode press the red stop-button at the top of the screen_
 
 * Navigate to "Preferences" - "Video" - under "My Video", check the "Enable HD" box 
 
-![Photo of HD settings]( mct-master.github.io/assets/img/ZOOM_hd.jpg "HD settings")
+![Photo of HD settings](https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/ZOOM_hd.jpg?raw=true "HD settings")
