@@ -14,8 +14,13 @@ _To end share mode press the red stop-button at the top of the screen_
 
 ### Turn off "automatically adjust microphone" function
 
-* Navigate to "Preferences" -> "Audio" -> uncheck the box where it says "automatically adjust microphones". This feature might cause your levels to go through the roof. 
+* Navigate to "Preferences" - "Audio" - uncheck the box where it says "automatically adjust microphones". This feature might cause your levels to go through the roof. 
+
+![Photo of Zoom mic settings](/assets/img/zoom_automic.jpeg "Zoom mic settings")
+
 
 ### Enable HD
 
-* Navigate to "Preferences" -> "Video" -> under "My Video", check the "Enable HD" box 
+* Navigate to "Preferences" - "Video" - under "My Video", check the "Enable HD" box 
+
+![Photo of HD settings](/assets/img/zoom_hd.jpeg "HD settings")
