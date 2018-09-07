@@ -14,11 +14,9 @@ _To end share mode press the red stop-button at the top of the screen_
 
 ### Turn off "automatically adjust microphone" function
 
-* Navigate to "Preferences" - "Audio" - uncheck the box where it says "automatically adjust microphones". This feature might cause your levels to go through the roof. 
+* Navigate to "Preferences" - "Audio" - uncheck the box where it says "automatically adjust microphones". This feature might cause your levels to go through the roof. One of the important issues in communication via zoom is the level of people talking around the room, which is being automated by default, by the Zoom. So if the box is checked it is being changed constantly to equalize the different sound sources (people talking around the room) on the same level. Therefore it's important to turn it off, whenever one logs in to that program, in order to be able to adjust the proper level manually.
 
-![Photo of Zoom mic settings](https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/ZOOM_automic.jpg?raw=true "Zoom mic settings")
-    
-
+![Audio Setting](https://support.zoom.us/hc/en-gb/article_attachments/203793116/2_TestingAudio.PNG "Audio Setting")
 
 ### Enable HD
 
