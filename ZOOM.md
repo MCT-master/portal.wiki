@@ -8,3 +8,14 @@
 2. Choose which screen to share and press green share-button.
 
 _To end share mode press the red stop-button at the top of the screen_
+
+
+## Preferences
+
+### Turn off "automatically adjust microphone" function
+
+* Navigate to "Preferences" -> "Audio" -> uncheck the box where it says "automatically adjust microphones". This feature might cause your levels to go through the roof. 
+
+### Enable HD
+
+* Navigate to "Preferences" -> "Video" -> under "My Video", check the "Enable HD" box 
