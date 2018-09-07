@@ -5,5 +5,5 @@ A PTZ camera, short for Pan-Tilt-Zoom, is a camera that is capable of remote dir
 
 ![PTZ Camera](https://pro-av.panasonic.net/en/sales_o/camera/aw-he40/img/img_aw-he40.jpg)
 
-Link 1 https://pro-av.panasonic.net/en/sales_o/camera/aw-he40/index.html
+[Panasonic PTZ camera home](https://pro-av.panasonic.net/en/sales_o/camera/aw-he40/index.html)
 
