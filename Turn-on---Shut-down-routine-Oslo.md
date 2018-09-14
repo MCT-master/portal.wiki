@@ -7,11 +7,11 @@
 
 3. Turn on the MIDAS mixer, switch in the back of the mixer, to the left:
 
-<img scr="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/switchMIDAS.jpg" width=400 height=350>
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/switchMIDAS.jpg" width=380 height=350>
 
 4. Turn on TICO, switch is hidden under the metal coating, to the left as shown on the picture:
 
-<img scr="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/switchTICO.jpg" width=350 height=350>
+<img src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/img/switchTICO.jpg" width=350 height=350>
 
 ### If you are going to use Zoom, follow these directions:
 
@@ -26,5 +26,4 @@
 2. Turn off "Camera on/off" switch to turn off the camera
 3. Turn off the MIDAS mixer
 4. Turn off TICO, switch is hidden under the metal coating.
-
 
