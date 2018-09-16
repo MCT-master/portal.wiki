@@ -27,4 +27,4 @@ This picture, taken on Oslo side, indicates that Oslo (IN) is sending a signal t
 <img src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/img/TICO_display_fail.jpg" width=750 height=400>
 
 
-**TICO is currently not up and running, and we are waiting for the TICO unit in Trondheim to be updated with the newest firmware!. This will happen during september 14!**
+The ![TICO Alliance](https://www.tico-alliance.org/) is the consortium promoting TICO.
