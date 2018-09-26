@@ -1,5 +1,8 @@
 ### Plug and play
-Just connect the 
+Just plug it into one of your USB ports. If Zoom don't switch the speaker and microphone automatically to Jabra, you have to do this in settings on Zoom.
+
+Connecting with bluetooth: 
+1. Take the bluetooth connector out of the Jabra bag (see picture)
 
 
 Jabra speaker and microphone, works really well. Plug and play. Just select it as speaker and microphone in Zoom. It did this automatically when we plugged it in.  
