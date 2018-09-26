@@ -11,10 +11,10 @@
 
 
 
-## How to share screen
+## How to share screen (* and sound played from your computer if preferred *)
 
 1. Press green tab/button at the navigation line (Share-button).
-2. Choose which screen to share and press green share-button.
+2. Choose which screen to share (* and press "Share computer sound" down left *), then press green share-button.
 
 _To end share mode press the red stop-button at the top of the screen_
 
