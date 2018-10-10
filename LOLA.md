@@ -1,3 +1,5 @@
+[Lola Manual PDF](https://conts.it/art/lola-project/old-lola-project-web-site/documents/Lola_Manual_1.4.2_rev_001.pdf)
+
 LOLA setup in the Portal.
 
 ### LOLA system audio setup:
