@@ -1,4 +1,6 @@
-[Lola Manual PDF](https://conts.it/art/lola-project/old-lola-project-web-site/documents/Lola_Manual_1.4.2_rev_001.pdf)
+[Lola User Manual](https://conts.it/art/lola-project/old-lola-project-web-site/documents/Lola_Manual_1.4.2_rev_001.pdf) 
+
+LOLA stands for Low Latency Audio Visual Streaming System.
 
 LOLA setup in the Portal.
 
