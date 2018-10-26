@@ -1,1 +1,3 @@
 [NDI](https://www.newtek.com/ndi/), Network Device Interface, by NewTek lets you send audio, video and metadata between different devices and programs, either on the same computer or over IP.
+
+With the [OBS-NDI integration](https://obsproject.com/forum/resources/obs-ndi-newtek-ndi™-integration-into-obs-studio.528/), it is possible to have [OBS](https://github.com/MCT-master/Portal/wiki/Open-Broadcaster-Software-Studio) as a source to an NDI device.
