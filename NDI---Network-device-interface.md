@@ -1,0 +1,1 @@
+[NDI](https://www.newtek.com/ndi/), Network Device Interface, by NewTek lets you send audio, video and metadata between different devices and programs, either on the same computer or over IP.
