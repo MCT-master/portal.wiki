@@ -12,26 +12,17 @@ The Lola system requires very specific hardware to be able to work. Here we will
 
 ### Audio input/output
 
-– RME HDSPe-AIO (PCI-Express internal card)
-
-– RME Hammerfall HDSP 9632 (PCI internal card)
-
-– RME Multiface II (PCI/PCIe host card + external ADC/DAC box)
+- RME HDSPe-AIO (PCI-Express internal card)
+- RME Hammerfall HDSP 9632 (PCI internal card)
+- RME Multiface II (PCI/PCIe host card + external ADC/DAC box)
 
 
 ### Video input
 
-– Imperx: CXP-B1410C, CXP-B1411C and ICX-B1410C (old Gen 1 model)
-
-– Ximea xiQ line: MQ013CG-E2
-
-– Grasshopper3 series:
-
-GS3-U3-41C6C (Color camera) and GS3-U3-41C6M (Monochrome camera)
-
-– Flea3 series:
-
-FL3-U3-13S2C-CS (Color camera)
+- Imperx: CXP-B1410C, CXP-B1411C and ICX-B1410C (old Gen 1 model)
+- Ximea xiQ line: MQ013CG-E2
+- Grasshopper3 series: GS3-U3-41C6C (Color camera) and GS3-U3-41C6M (Monochrome camera)
+– Flea3 series: FL3-U3-13S2C-CS (Color camera)
 
 
 ### Video output
