@@ -47,6 +47,12 @@ A slight low-frequency cut-off at 80 Hz was introduced to avoid “muddy” and 
 
 <img src="https://github.com/MCT-master/Portal/blob/master/40330273_509029842875009_2063204728816271360_n.jpg" width="400" height="700" />
 
+## Network setup
+
+### Ports
+
+It is crucial that ports 19788, 19798, 7000 are open both directions (in *and* out) on both TCP and UDP. 
+
 ### Testing LOLA against Uninett
 
 There is a running LOLA machine at Uninett (the Norwegian internet provider for universities), which can best tested on the IP 158.38.100.101 (mm-echo.uninett.no). It runs with LOLA version 1.5, with sampling rate 48khz and compressed video.
