@@ -1,6 +1,6 @@
 Read the [Lola User Manual](https://conts.it/art/lola-project/old-lola-project-web-site/documents/Lola_Manual_1.4.2_rev_001.pdf) 
 
-## Lola
+## About Lola
 
 Lola is an Audio Visual Streaming System developed by “Conservatorio di Musica G. Tartini”, Trieste, Italy, in collaboration with GARR, the Italian Academic and Research Network. LOLA goal is to provide a tool for real-time audio/video “natural” distance human interaction. It was originally conceived for distance music performances, education and production, but can be used for any other scenario where real-time interaction is required. A special attention has been paid to the optimization of the signal processing and transmission in order to keep the system latency as low as possible, below the human delay perception threshold. Both Standard Definition video (SD) and High Definition video (HD) modes are supported from version 1.4.x
 
@@ -23,7 +23,6 @@ The Lola system requires very specific hardware to be able to work. Here we will
 - Ximea xiQ line: MQ013CG-E2
 - Grasshopper3 series: GS3-U3-41C6C (Color camera) and GS3-U3-41C6M (Monochrome camera)
 – Flea3 series: FL3-U3-13S2C-CS (Color camera)
-
 
 ### Video output
 
@@ -48,6 +47,10 @@ A slight low-frequency cut-off at 80 Hz was introduced to avoid “muddy” and 
 <img src="https://github.com/MCT-master/Portal/blob/master/40330273_509029842875009_2063204728816271360_n.jpg" width="400" height="700" />
 
 ## Network setup
+
+### Oslo network setup
+
+[More info about Oslo network setup](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/wiki/internal/index.html) (requires login)
 
 ### Ports
 
