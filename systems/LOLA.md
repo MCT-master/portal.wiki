@@ -1,6 +1,11 @@
-Read the [Lola User Manual](https://conts.it/art/lola-project/old-lola-project-web-site/documents/Lola_Manual_1.4.2_rev_001.pdf) 
+## LOLA status in Portals by January 16, 2019:
+
+Lola __video__ is at the time not working on the Trondheim side, due to issues with the camera and cpu. No reported problems with the camera on the Oslo side, except for bad quality and weird colours. Lola __audio__ is working fine, and from now on we will continue on with the combo of using Lola for audio and Zoom for video. 
+
 
 ## About Lola
+
+Read the [Lola User Manual](https://conts.it/art/lola-project/old-lola-project-web-site/documents/Lola_Manual_1.4.2_rev_001.pdf) 
 
 Lola is an Audio Visual Streaming System developed by “Conservatorio di Musica G. Tartini”, Trieste, Italy, in collaboration with GARR, the Italian Academic and Research Network. LOLA goal is to provide a tool for real-time audio/video “natural” distance human interaction. It was originally conceived for distance music performances, education and production, but can be used for any other scenario where real-time interaction is required. A special attention has been paid to the optimization of the signal processing and transmission in order to keep the system latency as low as possible, below the human delay perception threshold. Both Standard Definition video (SD) and High Definition video (HD) modes are supported from version 1.4.x
 
