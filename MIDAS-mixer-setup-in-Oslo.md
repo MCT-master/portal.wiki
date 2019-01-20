@@ -61,7 +61,8 @@ _Software available to control the mixer – M32-Q (Android, IOS, Windows, Mac)_
 
 _MCT NTNU (search on zoom to connect)_
 
-The Preset for the MIDAS mixer routing can be found from the link below
+The Preset for the MIDAS mixer routing can be found from this link
+
 [  MCT STD](https://github.com/MCT-master/Portal/blob/master/MCT%20STD.scn)
 
 
