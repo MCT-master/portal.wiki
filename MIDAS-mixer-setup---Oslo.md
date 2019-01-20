@@ -6,17 +6,17 @@ _Here is where the the mixer receives audio. Input sections are the 4 buttons on
 
 ![](https://github.com/MCT-master/Portal/blob/master/midass%202.jpg)
 
-**INPUTS 1-16 **
+**INPUTS 1-16**
 
 _for local input (Audio from Microphones). Currently there are 4 microphones set up (Ch 1-4)_
 _Adjust these channels to change the level of the incoming signal from the microphones_
 
-**INPUTS 17-32 **
+**INPUTS 17-32**
 
 _Additional external inputs - (small jack for laptop/devices Ch 17-18)_
 
 
-**AUX in USB **
+**AUX in USB**
 _for external (Trondheim) input. This is the signal received from Trondheim, if you would like to change the volume of one of the connections being received over the portal, adjust these faders_
 
  aux 1+2 –  Zoom
@@ -34,7 +34,7 @@ _This button will change the fader on the left to show the signal sent to Trondh
 
 _To adjust audio sent to each bus on the left, press the SEL button located on the top of each bus channel. Then the faders on the AUX tracks will change and show the level sent to the Bus selected._
 
-**Right Side – OUTPUT **
+**Right Side – OUTPUT**
 
 ![](https://github.com/MCT-master/Portal/blob/master/midass%204.jpg)
 
@@ -42,7 +42,7 @@ _The right side of the Midas mixer are the busses routed to the output that is s
 
 ![](https://github.com/MCT-master/Portal/blob/master/midass%205.jpg)
 
-**BUS 1-8 (Audio TO Trondheim) **
+**BUS 1-8 (Audio TO Trondheim)**
 
 _These are the busses for Zoom/Tico/Lola sent to Trondheim. Adjust these faders to change the level going through the portal sent to Trondheim._
  
