@@ -2,7 +2,7 @@
 
 _[Tico](https://github.com/MCT-master/Portal/wiki/TICO) is not working on Trondheim side, and we are waiting for this to be fixed. LOLA sound is working fine, and Zoom is the only real option for video at the moment. So we are currently using LOLA for audio and Zoom for video._ 
 
-_Directions on how to set up Lola audio on the MIDAS mixer will updated on [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32)._
+_Directions on how to set up Lola audio on the MIDAS mixer will updated on [this page](https://github.com/MCT-master/Portal/wiki/MIDAS-mixer-setup-in-Oslo)._
 
 **Turn-on routine Oslo (updated on January 23 2019)**
 
@@ -14,10 +14,10 @@ _Directions on how to set up Lola audio on the MIDAS mixer will updated on [this
 6. We are currently using the TV wall for Zoom Video. It should preferably be on all the time, but if it's off, turn it on with the TICO monitor remote control.
 7. In Zoom, choose the "Blackmagic Web Presenter" for video, and push "Start Video"
 
-_Now it's time to turn on the audio. _
+_Now it's time to turn on the audio._
 
 1. Make sure the Midas mixer is on, and turn up the master volume switch
-2. If no settings are changed on the mixer since last time, there should be sound with Zoom now. For details about Midas mixer, visit [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32).
+2. If no settings are changed on the mixer since last time, there should be sound with Zoom now. For details about Midas mixer, visit [this page](https://github.com/MCT-master/Portal/wiki/MIDAS-mixer-setup-in-Oslo).
 3. But we want LOLA sound, not Zoom sound. Turn on Lola machine. Password: LOLA4ever!
 4. Hit "LOLA XIMEA" on the desktop
 5. Connect without video. Or perhaps Trondheim side logs on before you, then a black screen will appear and you are connected!
