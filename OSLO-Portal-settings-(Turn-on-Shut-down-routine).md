@@ -5,6 +5,7 @@ _[Tico](https://github.com/MCT-master/Portal/wiki/TICO) is not working on Trondh
 _Directions on how to set up Lola audio on the MIDAS mixer will updated on [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32)._
 
 **Turn-on routine Oslo (updated on January 23 2019)**
+
 1. Turn on the Canon HD camera:
 2. Turn on the Zoom PC
 3. Log on to the computer with your UiO user and password and log into Zoom with your Zoom account.
@@ -13,7 +14,8 @@ _Directions on how to set up Lola audio on the MIDAS mixer will updated on [this
 6. We are currently using the TV wall for Zoom Video. It should preferably be on all the time, but if it's off, turn it on with the TICO monitor remote control.
 7. In Zoom, choose the "Blackmagic Web Presenter" for video, and push "Start Video"
 
-Now it's time to turn on the audio. 
+_Now it's time to turn on the audio. _
+
 1. Make sure the Midas mixer is on, and turn up the master volume switch
 2. If no settings are changed on the mixer since last time, there should be sound with Zoom now. For details about Midas mixer, visit [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32).
 3. But we want LOLA sound, not Zoom sound. Turn on Lola machine. Password: LOLA4ever!
