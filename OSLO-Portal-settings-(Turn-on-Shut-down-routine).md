@@ -1,34 +1,29 @@
-## Update on the Portal settings, January 16 2019
+## Update on the Portal settings, January 23 2019
 
-[Tico](https://github.com/MCT-master/Portal/wiki/TICO) is not working on Trondheim side, and we are waiting for this to be fixed. We could still be using Tico just for video on the Oslo side (if we make sure that Trondheim side has turned on the camera and the Tico box), however, by now the HDMI cable from the TV wall is connected to the [Sony Video Mixer](https://github.com/MCT-master/Portal/wiki/Sony-video-mixer), and we are not supposed to touch it yet because Anders Tangen is currently working on it. So we will leave Tico for now, until we know more.
+_[Tico](https://github.com/MCT-master/Portal/wiki/TICO) is not working on Trondheim side, and we are waiting for this to be fixed. LOLA sound is working fine, and Zoom is the only real option for video at the moment. So we are currently using LOLA for audio and Zoom for video._ 
 
-Trondheim side is also having issues with [Lola](https://github.com/MCT-master/Portal/wiki/LOLA) video. However, the Lola audio is working fine, and we will from now on use a dual setup of Lola for audio and Zoom for video. Directions on how to set up Lola audio on the MIDAS mixer will updated on [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32). For the TV settings follow these directions:
-1. Turn on the Zoom PC
-2. Log on to the computer with your UiO user and password and log in to Zoom with your Zoom account.
-3. In Zoom, search for MCT Trondheim, and press "join meeting"
-4. If this is not working, see if any of the Trondheim students are online, and call them on Zoom.
-5. Turn on Panasonic camera with remote control
-6. We are currently using HDMI2 input on the Panasonic TV for Zoom. If the screen appears black, check if the HDMI cable is too loose. The HDMI3 input is connected to the PTZ camera for some reason.
+_Directions on how to set up Lola audio on the MIDAS mixer will updated on [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32)._
 
+**Turn-on routine Oslo (updated on January 23 2019)**
+1. Turn on the Canon HD camera:
+2. Turn on the Zoom PC
+3. Log on to the computer with your UiO user and password and log into Zoom with your Zoom account.
+4. In Zoom , enter "Join" and connect to "mctntnu".
+5. If this is not working, see if any of the Trondheim students are online, and call them on Zoom.
+6. We are currently using the TV wall for Zoom Video. It should preferably be on all the time, but if it's off, turn it on with the TICO monitor remote control.
+7. In Zoom, choose the "Blackmagic Web Presenter" for video, and push "Start Video"
 
-## Entering the Portal in the beginning of the day (when Tico is working, which it currently is not)
+Now it's time to turn on the audio. 
+1. Make sure the Midas mixer is on, and turn up the master volume switch
+2. If no settings are changed on the mixer since last time, there should be sound with Zoom now. For details about Midas mixer, visit [this page](https://github.com/MCT-master/Portal/wiki/Midas-M32).
+3. But we want LOLA sound, not Zoom sound. Turn on Lola machine. Password: LOLA4ever!
+4. Hit "LOLA XIMEA" on the desktop
+5. Connect without video. Or perhaps Trondheim side logs on before you, then a black screen will appear and you are connected!
+6. Now, make sure the settings are right on the mixer: To control what you _send_ to LOLA, "Fader Flip" button must be on and blinking red. On right side, only LOLA faders should be up, and main volume fader.
+7. Turn off the "fader flip" button and hit "AUX IN USB" button on the left to control inputs from LOLA. Turn down the Zoom faders if they are up, only Lola faders should be up
 
-1. Turn on "Room in use" button, next to the door
-2. Turn on "Camera on/off" switch to turn on the camera
-
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/switch.jpg" width=350 height=500>
-
-3. Turn on the MIDAS mixer, switch in the back of the mixer, to the left:
-
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/switchMIDAS.jpg" width=380 height=350>
-
-4. Turn on TICO, switch is hidden under the metal coating, to the left as shown on the picture:
-
-<img src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/img/switchTICO.jpg" width=350 height=350>
+_That's it! "Can you hear me now?!"_
 
 # Leaving the Portal for the day
 
-1. Turn off "Room in use" button
-2. Turn off "Camera on/off" switch to turn off the camera
-3. Turn off the MIDAS mixer
-4. Turn off TICO, Lola, Zoom, or any system used.
+1. Turn off any systems used, _except_ from the TV wall. It can be on all the time. Remember to turn off the Canon HD camera.
