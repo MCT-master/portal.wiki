@@ -1,3 +1,5 @@
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/Jabra%20bluetooth%20connector.png" width="50%"> <br>
+
 # Changing camera angles - with the means at hand
 
 In order to have presenters in Oslo looking in the right direction for both for the Trondheim and the Oslo audience, we moved the Polycom camera to the left-back of the Portal room in Oslo.
