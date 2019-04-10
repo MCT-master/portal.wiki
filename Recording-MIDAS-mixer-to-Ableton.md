@@ -23,10 +23,7 @@ Before recording make sure to “ARM all tracks”
 Record in the arrangement view.
 Remember: in the template there is a LIMITER plugin on the master channel.
 
-![https://github.com/MCT-master/Portal/blob/master/img/midas1.jpg](MIDAS Setup 1)
-
-![https://github.com/MCT-master/Portal/blob/master/img/midas2.jpg](MIDAS Setup 2)
+![Ableton Setup 1](https://github.com/MCT-master/Portal/blob/master/img/midas1.jpg)
+![Ableton Setup 2](https://github.com/MCT-master/Portal/blob/master/img/midas2.jpg)
 
 6. After the recording, render the file (with optional mixing before hand). The input from the mixer is pre fader (the fader level on the Midas mixer does not have any influence on the actual recording level).
-
-
