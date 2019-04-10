@@ -26,4 +26,6 @@ _During the factory restore process, the system displays the Polycom startup scr
 
 ## OBS!
 
+The microphone have to be turned on(green light) to send audio on Polycom. If muted, it will not send any sound, even though other sound sources are connected. 
+
 <img src="https://github.com/MCT-master/Portal/blob/master/img/polycom_mic.jpg" width="350" /> 
