@@ -1,0 +1,1 @@
+<img src="https://github.com/MCT-master/Portal/blob/master/img/AmbisSetup-speakers.jpg?raw=true" width="30%" />
