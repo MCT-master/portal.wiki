@@ -1,4 +1,4 @@
-<img src="https://github.com/MCT-master/Portal/blob/master/img/DIbox.jpg">
+<img src="https://github.com/MCT-master/Portal/blob/master/img/DIbox2.jpeg">
 
 To prevent mobile phones and other equipment to be killed by 48 phantom power, we use a DI box. To connect a jack cable directly to the Midas mixer has proven to be risky, as phantom power easily can be turned on on the jack channels by mistake. That's why we now use a DI box between the jack cable and the midas mixer in the Oslo Portal. Three mobile phones died after getting electro shock on the Oslo side ...
 
