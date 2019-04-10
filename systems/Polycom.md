@@ -33,6 +33,7 @@ The microphone have to be turned on(green light) to send audio on Polycom. If mu
 
 To disable Polycom microphone:
 1. Go to Home -> System -> Admin Settings -> Audio -> Audio Settings 
-2. Make sure the toggle of "Enable Polycom Microphone" is off 
+2. Make sure the toggle of "Enable Polycom Microphone" is off
+ 
 
 <img src="https://github.com/MCT-master/Portal/blob/master/img/polycom_mic.jpg" width="350" /> 
