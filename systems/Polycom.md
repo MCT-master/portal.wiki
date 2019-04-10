@@ -26,4 +26,4 @@ _During the factory restore process, the system displays the Polycom startup scr
 
 ## OBS!
 
-<img src="https://github.com/MCT-master/Portal/tree/master/img/polycom_mic.jpg" width="350" /> 
+<img src="https://github.com/MCT-master/Portal/blob/master/img/polycom_mic.jpg" width="350" /> 
