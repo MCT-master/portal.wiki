@@ -23,3 +23,7 @@ This operation completely erases the system's flash memory and reinstalls the so
 3. Keep holding the restore button for 5 more seconds, then release it.
 
 _During the factory restore process, the system displays the Polycom startup screen on component monitors. Other types of monitors will be blank. Do not power off the system during the factory restore process. The system restarts automatically when the process is complete._
+
+## OBS!
+
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/polycom_mic.jpg" width="350" /> 
