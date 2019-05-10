@@ -13,8 +13,15 @@
 
         Lola output 4 --- > 28  Input Midas
 
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial1.JPG" />
+
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial5.JPG" />
+
 4. Reaper. Out from computer
     Routing - home, inputs 17-24 (choose card 1-8)
+
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial6.JPG" />
+
 5. Midas -> BS 11 & BS 12 -> Headphone Amp
 6. Totalmix setup:
 
@@ -23,6 +30,8 @@
     2. Card out (arrows)
 
     3. To choose what comes from Lola, Aux In 1-6/TB
+
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial8.JPG" />
 
 7. What OSLO send to Trondheim:
 
@@ -38,7 +47,15 @@
 
 8. Send to Trondheim (RME - > Lola)
     Bus 5-8 (green colours)
+
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial7.JPG" />
+
 9. Store Preset:
     1. Press Show Control -> view
+
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial9.JPG" />
+
     2. use <- -> to go to scenes
     3. use knob to control save, choose empty slot and give it a name.
+
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial10.JPG" />
