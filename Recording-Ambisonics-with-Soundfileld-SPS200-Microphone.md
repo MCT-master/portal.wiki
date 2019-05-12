@@ -30,7 +30,7 @@ Omni pattern – **W axis**
 SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-format to four channel B-format. And this plugin is free and can be found from the[link](https://www.soundfield.com/#/products/surroundzone2)
 
 <figure align="center">
-<img src="https://github.com/MCT-master/Portal/blob/master/sourrondzone.png" width="50%" height="50%" >
+<img src="https://github.com/MCT-master/Portal/blob/master/sourrondzone.png" width="80%" height="80%" >
 </figure>
 
 
@@ -46,7 +46,7 @@ The B-format can be decoded into a binaural format to listen in headphones by us
 Also, The B-format can be decoded into a speaker array by using the AIRA decoder which is included in the IEM plugin suite.
 
 <figure align="center">
-<img src="https://github.com/MCT-master/Portal/blob/master/AIRA.PNG" width="80%" height="80%" >
+<img src="https://github.com/MCT-master/Portal/blob/master/AIRA.PNG" width="90%" height="90%" >
 </figure>
 
 
