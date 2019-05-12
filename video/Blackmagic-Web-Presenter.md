@@ -1,7 +1,12 @@
-The [Blackmagic Web Presenter](https://www.blackmagicdesign.com/products/blackmagicwebpresenter) is used for simple streaming in MCT. It "only" outputs 720p, but this can still be quite fine with a good input.
+The [Blackmagic Web Presenter](https://www.blackmagicdesign.com/products/blackmagicwebpresenter) is used for streaming in MCT. It functions as a capture card, providing a video feed to USB. It "only" outputs 720p, but this can still be quite fine with a good input. As a secondary function, audio can be connected, making it a simple audio input device.
+
+It has 2 video inputs, one HDMI and one SDI. Both have the option to loop the video signal back out using the same type of connector. Using the buttons on the front panel, either the SDI or HDMI can be selected to be output.
+
+
 
 ## Audio settings.
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/img/BlackMagic.jpg" width="50%"> <br>
+Audio can be routed to the stereo phono inputs or the line XLR input on the back of the Blackmagic Web Presenter.
 
 #### How to change volume of XLR input:
 1. Push MENU button
