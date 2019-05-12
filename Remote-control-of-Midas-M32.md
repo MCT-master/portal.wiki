@@ -1,7 +1,7 @@
 
 # Remote control program for Windows and MAC
 
-You can find the program <a href="https://www.midasconsoles.com//Categories/Midas/Mixers/Digital/M32/p/P0B3I/Downloads#googtrans(en|en)">here</a>. Once you have the program installed, run the program and enter the setup. You will then see a window like in the image below.
+You can find the program <a href="https://www.midasconsoles.com//Categories/Midas/Mixers/Digital/M32/p/P0B3I/Downloads#googtrans(en|en)">here</a>, in the "apps" tab. Once you have the program installed, run the program and enter the setup. You will then see a window like in the image below.
 
 <figure align="center">
 <img src="https://raw.githubusercontent.com/MCT-master/Portal/master/img/M32Remote.PNG" alt="Midas M32 remote control windows" width="80%">
