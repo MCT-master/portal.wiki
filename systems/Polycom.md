@@ -26,6 +26,10 @@ _During the factory restore process, the system displays the Polycom startup scr
 
 ## OBS!
 
+### Not responding to remote control
+
+The Polycom receives input from the remote by an IR sensor located on the camera and will not respond if the camera is not connected.
+
 ### If not sending any sound
 
 If Polycom microphone is enabled:
