@@ -28,7 +28,10 @@ Omni pattern – **W axis**
 
 SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-format to four channel B-format. And this plugin is free and can be found from the[link](https://www.soundfield.com/#/products/surroundzone2)
 
-![](https://github.com/MCT-master/Portal/blob/master/sourrondzone.png)
+<figure align="center">
+<img src="https://github.com/MCT-master/Portal/blob/master/sourrondzone.png" width="50%" height="50%" >
+</figure>
+
 
 ### Decoding for binaural audio
 
