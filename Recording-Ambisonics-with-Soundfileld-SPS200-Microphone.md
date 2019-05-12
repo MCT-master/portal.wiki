@@ -5,29 +5,32 @@
 
 The capsules are labeled as
 
-**LF** – left front - **RED** 
-
-**RF** – Right front. – **Yellow**
-
-**LB** – Left back. -**Green**
-
-**RB**– Right back. – **Blue**
+**LF** – left front - **RED**   
+**RF** – Right front. – **Yellow**  
+**LB** – Left back. -**Green**  
+**RB**– Right back. – **Blue**  
 
 The microphone can be oriented as “front facing”, “upside down” or “end-fire” depending on the direction of the audio source. 
 
 
 ## Four axis are defined as below.
  
-Left and right – Y axis
-
-Front and back – X axis
-
-Up and down – Z axis
-
-Omni pattern – W axis.
+Left and right – **Y axis**  
+Front and back – **X axis**  
+Up and down – **Z axis**   
+Omni pattern – **W axis**   
 
 ### Converting four channel A format to B-format
 
-SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-format to four channel B-format. And this plugin is free and can be found from this [link](https://www.soundfield.com/#/products/surroundzone2)
+SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-format to four channel B-format. And this plugin is free and can be found from the[link](https://www.soundfield.com/#/products/surroundzone2)
+
+### Decoding for binaural audio
+
+The B-format can be decoded into a binaural format to listen in headphones by using IEM binaural decoder which can be found in the [IEM plugin suite](https://plugins.iem.at/#tab-EnergyVisualizer)
+
+### Decoding for a speaker array
+Also, The B-format can be decoded into a speaker array by using the AIRA decoder which is included in the IEM plugin suite.
+
+
 
 
