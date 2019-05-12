@@ -14,6 +14,8 @@ The capsules are labeled as
 
 The microphone can be placed as “front facing”, “upside down” or “end-fire” depending on the direction of the audio source. The side that includes the **soundfield logo** is the **front of the mic**. 
 
+![orientation](https://github.com/MCT-master/Portal/blob/master/SPS200.png)
+
 
 ## Four axis are defined as below.
  
@@ -25,6 +27,8 @@ Omni pattern – **W axis**
 ### Converting four channel A format to B-format
 
 SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-format to four channel B-format. And this plugin is free and can be found from the[link](https://www.soundfield.com/#/products/surroundzone2)
+
+![](https://github.com/MCT-master/Portal/blob/master/sourrondzone.png)
 
 ### Decoding for binaural audio
 
