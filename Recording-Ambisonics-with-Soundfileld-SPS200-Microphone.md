@@ -25,3 +25,9 @@ Front and back – X axis
 Up and down – Z axis
 
 Omni pattern – W axis.
+
+### Converting four channel A format to B-format
+
+SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-format to four channel B-format. And this plugin is free and can be found from this [link](https://www.soundfield.com/#/products/surroundzone2)
+
+
