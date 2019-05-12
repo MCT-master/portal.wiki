@@ -38,6 +38,10 @@ SOUNDFIELD SURROUNDZONE2 software can be used to encode the four channel A-forma
 
 The B-format can be decoded into a binaural format to listen in headphones by using IEM binaural decoder which can be found in the [IEM plugin suite](https://plugins.iem.at/#tab-EnergyVisualizer)
 
+<figure align="center">
+<img src="https://github.com/MCT-master/Portal/blob/master/Binural.PNG" width="50%" height="50%" >
+</figure>
+
 ### Decoding for a speaker array
 Also, The B-format can be decoded into a speaker array by using the AIRA decoder which is included in the IEM plugin suite.
 
