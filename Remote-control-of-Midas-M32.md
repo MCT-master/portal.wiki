@@ -33,4 +33,4 @@ You can find the program <a href="https://play.google.com/store/apps/details?id=
  android app setup" width="20%">
 </figure>
 
-When connecting, a loading bar should be displayed and you will be directed to a window like shown above on the left. You can now control the mixer remotely. _If you can't connect to the IP of the mixer, follow the steps as explained in the previous section.
+When connecting, a loading bar should be displayed and you will be directed to a window like shown above on the left. You can now control the mixer remotely. _If you can't connect to the IP of the mixer, follow the steps as explained in the previous section._
