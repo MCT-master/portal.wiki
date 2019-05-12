@@ -10,7 +10,9 @@ The capsules are labeled as
 **LB** – Left back. -**Green**  
 **RB**– Right back. – **Blue**  
 
-The microphone can be oriented as “front facing”, “upside down” or “end-fire” depending on the direction of the audio source. 
+### Orientation
+
+The microphone can be placed as “front facing”, “upside down” or “end-fire” depending on the direction of the audio source. The side that includes the **soundfield logo** is the **front of the mic**. 
 
 
 ## Four axis are defined as below.
