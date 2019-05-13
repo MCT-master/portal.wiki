@@ -42,10 +42,14 @@ Some resources to learn different programming languages.
 
 ## Arduino
 
+- [Tutorials for Arduino code](https://www.arduino.cc/en/Tutorial/HomePage?from=Main.Tutorials)
+
 ## C++
 
-## Supercollider
+- [LearnCPP tutorials](https://www.learncpp.com/)
 
+## SuperCollider
 
+- [SuperCollider tutorials](https://supercollider.github.io/tutorials/)
 
 
