@@ -19,9 +19,11 @@ _Additional external inputs - (small jack for laptop/devices Ch 17-18)_
 **AUX in USB**
 _for external (Trondheim) input. This is the signal received from Trondheim, if you would like to change the volume of one of the connections being received over the portal, adjust these faders_
 
- aux 1+2 –  Zoom
- aux 3+4 –  Tico
- aux 5+6 -   Lola
+aux 1+2 –  Zoom
+
+aux 3+4 –  Tico
+ 
+aux 5+6 -   Lola
 
 _Adjust these AUX to change the level of the incoming signal from Zoom/Tico/Lola_
 
@@ -47,12 +49,15 @@ _The right side of the Midas mixer are the busses routed to the output that is s
 _These are the busses for Zoom/Tico/Lola sent to Trondheim. Adjust these faders to change the level going through the portal sent to Trondheim._
  
 Bus 1+2 – Zoom
+
 Bus 3+4 – Tico
+
 Bus 5+6 -  Lola
 
 **BUS 9-16 (Audio to extra speakers located on the left of the room)**
 
 Bus 9 – speaker left
+
 Bus 10 – speaker right
 
 **Extras**
