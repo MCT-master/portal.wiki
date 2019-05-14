@@ -1,7 +1,7 @@
 
-# Recording Ambisonics with Soundfileld SPS200 Microphone
+# Recording Ambisonics with Soundfield SPS200 Microphone
 
-**Soundfiled sps200** is a first order microphone with four capsules in a tetrahedral array. 
+**Soundfield sps200** is a first order microphone with four capsules in a tetrahedral array. 
 
 The capsules are labeled as
 
@@ -49,6 +49,9 @@ Also, The B-format can be decoded into a speaker array by using the AIRA decoder
 <img src="https://github.com/MCT-master/Portal/blob/master/AIRA.PNG" width="90%" height="90%" >
 </figure>
 
+For those who like a video format, here is the resident tutor Anders for the MCT portal course explaining how to use the microphone.
 
+
+https://www.youtube.com/watch?v=ke12BFRFGYA&t=42s
 
 
