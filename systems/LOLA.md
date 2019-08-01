@@ -71,4 +71,11 @@ It is crucial that ports 19788, 19798, 7000 are open both directions (in *and* o
 There is a running LOLA machine at Uninett (the Norwegian internet provider for universities), which can best tested on the IP 158.38.100.101 (mm-echo.uninett.no). It runs with LOLA version 1.5, with sampling rate 48khz and compressed video.
 
 ## LOLA Software Setup
-TBA
+The audio settings on the NTNU and UiO machines must be identical (except for the soundcard-specific Clock Source) The video settings can be different.
+The following settings has been tested, providing a reliable and good quality Audio/Video link.
+
+### Hammerfall DSP Settings
+open from System Tray – bottom right next to the clock
+
+The system works also setting both buffer sizes to 64 (32 is preferred, any other value is not compatible with LOLA).
+Wrong clock sources will determine significant distortions (clicking audio) in the received/transmitted stream.
