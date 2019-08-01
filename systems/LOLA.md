@@ -1,3 +1,8 @@
+## LOLA status in Portals by July 31, 2019:
+
+The existing hardware problem of the Lola machines has been fixed. Several audio-video configuration had been tested. Recommended software settings are detailed below.
+
+
 ## LOLA status in Portals by January 16, 2019:
 
 Lola __video__ is at the time not working on the Trondheim side, due to issues with the camera and cpu. No reported problems with the camera on the Oslo side, except for bad quality and weird colours. Lola __audio__ is working fine, and from now on we will continue on with the combo of using Lola for audio and Zoom for video. 
