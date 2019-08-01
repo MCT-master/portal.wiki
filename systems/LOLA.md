@@ -76,6 +76,78 @@ The following settings has been tested, providing a reliable and good quality Au
 
 ### Hammerfall DSP Settings
 open from System Tray – bottom right next to the clock
-
+![](https://github.com/MCT-master/Portal/blob/master/img/hammerfall.png)
 The system works also setting both buffer sizes to 64 (32 is preferred, any other value is not compatible with LOLA).
 Wrong clock sources will determine significant distortions (clicking audio) in the received/transmitted stream.
+
+### RME TotalMix FX Settings
+open from System Tray - bottom right next to the clock
+![](https://github.com/MCT-master/Portal/blob/master/img/RMEtotalmixNTNU.png)
+![](https://github.com/MCT-master/Portal/blob/master/img/RMEtotalmixUiO.png)
+The meters show the peak audio signal peak values (numerical and/or graphical). Ensure that there is no overload (shown in red) on the Analog Inputs, otherwise the other side will hear significant distortion due to digital clipping.
+Mind that the Software Playback levels shown (UiO) are related to the currently-selected hardware output (in the screenshot Analog ½ is the selected output, which is the RME soundcard output connected to the MIDAS mixer).
+
+### LOLA XIMEA Main Settings and Options
+open from icon on Desktop
+
+![](https://github.com/MCT-master/Portal/blob/master/img/LOLAximea.png)
+
+![](https://github.com/MCT-master/Portal/blob/master/img/LOLAsetup.png)
+
+Ensure that the LolaGUI process priority is set to Normal
+![](https://github.com/MCT-master/Portal/blob/master/img/LOLAprio.png)
+
+### LOLA XIMEA Setup
+open from Options -> Lola Setup
+![](https://github.com/MCT-master/Portal/blob/master/img/LOLAsetup.png)
+
+These settings must be changed when disconnected. Restarting Lola or Rebooting may be necessary if the link is not working (rare but it may happen).
+With 25 FpS, the UiO LOLA machine fails to stream the compressed video to NTNU (uncompressed is fine). Higher values are necessary. 26 FpS is the minimum value for a working video link (higher values increase the CPU and Network load, and determines a brightness flickering of UiO’s video).
+The compression quality can be changed. Lower values determine worst image quality, but less CPU and Network load. With values above 90 the audio link was not stable.
+
+### LOLA XIMEA Audio/Video Buffer Tuning and Image Adjustment
+
+These settings can also be changed when the connection is up and running.
+
+open from Tools -> A/V B. Tuning
+
+After changing the settings, wait a few seconds for the new buffer size to stabilize. Increasing the buffer size helps to cope with jitter in packets arrival rate, but it also introduces additional latency. The video does not require buffering (values can be set to 0 or to 1 at most, each unit refers to one frame). The audio requires at least a value of 10 (recommended range is 10 to 40). Each unit refers to a buffer of 32 (or 64) samples (depending on Hamerfall DSP settings). Increase this value if/when the audio consistently presents audible clicks.
+
+![](https://github.com/MCT-master/Portal/blob/master/img/LOLAbuffer.png)
+
+open from Tools -> Digital Cameras HW Color Correction
+
+This panel allows to adjust the color, the brightness and the luminosity (often required).
+
+### Alternative Video Settings
+
+Select Compression “NONE” and Camera Settings “1280x 1028-Mono8”. This will stream a grayscale uncompressed video (requires more bandwidth), where color will be restored by the Bayer Decoder (already auto enabled in the options). This setting delivers a better image quality (no compression) but poorer color fidelity (it can be partially recovered working on the HW Color Correction panel).
+
+Uncompressed full resolution RGB24 video is currently not supported because of bandwidth limitations from NTNU side (required about 850 Mbps, available up to 550 Mbps).
+
+### Troubleshooting
+
+Hardware:
+In case of NO sound:
+* Checking the input and output fiber cable (ADAT connections) to make sure the connections are right (NTNU only).
+* Checking the Analog In and Analog out connections, between the RME Soundcard and Mixer.
+
+
+Software:
+In case of NO sound:
+* Checking the LOLA’s offset in Options/LOLA Settings. It should be set to 6 for NTNU and 0 for UiO
+* Checking the sample rate (should be 44100 Hz). 
+* Checking the TotalMix Hardware Inputs to see if the signal is going into the system from the mixer and interface, then checking the Hardware outputs (Sending)
+* Checking the Software Playback to see if the signal is coming in from LOLA, going into the interface and mixer (Receiving)
+* Checking the Hardware output levels to see if they match the Software Playback levels
+* Going into the Matrix mode to check the routing of Hardware Output. Sending the vertical outputs in order to ADAT1/2 / ADAT 3/4 / ADAT 5/6 / ADAT 7/8. (NTNU only)
+
+In the case of clicking sound:
+* Send a test signal and in the case of rhythmic clicks, check the clock source of the interface in the Hammerfall DSP and set it to ADAT in (NTNU) and Internal (UiO)
+* Increasing the audio buffer, and trying to disable the DirectX acceleration (right click on both video windows and select the corresponding option).
+* Checking the Dropped Packets and Realigned Buffers in the Network Monitor.
+* Adjusting the latency and matching it at the both sides.
+* Monitor the send and receive to make sure of the stabilization of the network (Task manager => Performance tab => Ethernet)
+* Compressing the video to free some bandwidth for Audio.
+* Right clicking on the video window and checking the Window Info and matching it with the settings.
+* Check the levels in Totalmix to see if there are any distortions due to saturation/overload of the analog inputs.
