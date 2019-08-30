@@ -2,13 +2,23 @@
 
 [Wikipedia article on Zoom Video Communications](https://en.wikipedia.org/wiki/Zoom_Video_Communications)
 
-### Directions for using Zoom in the Oslo Portal (updated September 14, 2018):
+### Directions for using Zoom in the Oslo Portal (updated 30 August 2019):
 
-1. Turn on Panasonic TV with remote control
-2. If Tico is not working, and you have to use the microphones with zoom, pull out the three XLR-cables from the floor (Input 1, 2 and 3) and connect them to input 1, 2 and 3 of the Studiolive Mixer (which is connected to the laptop through USB). Turn on the mixer and turn up the main switch. Remember that the button **USB send** (1/2), which is located over Main volume knob, has to be ON.
-3. Turn on Lenovo laptop, log in with your UiO username/password and log into Zoom (use the web browser and connect to the meeting from zoom.us) Select **ConferenceCam Connect** for camera, and if we are using Tico for sound, mute microphone. If Tico is not working, select **Microphone (StudioLive AR12)** microphone and **Speaker/HP (Realtek High Definition Audio)** (connected to PC with minijack) for output sound.
-4. When finished using Zoom, Log out of Zoom and turn off laptop, mixer and Panasonic TV. 
+When you (Oslo) enter the room in the morning, do the following:
 
+- Make sure that the iPad is charging and open up the "Zoom room app"
+- Enter the letter code, which will appear on the TVs. (NEC on matrix 1/1 and Sony on matrix 2/2) 
+- Now, you should have a connection between the Zoom room, the PC and the iPad
+- Try to call "NTNU portal" (Robin will later try to set automatic meetings every day)
+- Via the iPad, you can control every parameter; camera angle, audio, etc. 
+- As a default, Huddly cam is selected. I recommend you to use the Logitech cam (the flickering issue has been fixed)
+- If you need to perform changes under "Settings", the code is 00000
+
+Troubleshooting:
+
+- If you don't get any Internet connection, make sure that Wifi is set to "nettbrett 2"
+- If the letter code does not match, use "retry" on the iPad
+- No audio or video; make sure that the correct audio and video source and output is selected under settings
 
 
 ## How to share screen (* and sound played from your computer if preferred *)
