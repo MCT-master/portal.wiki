@@ -62,6 +62,9 @@
 
 New Section to be edited during MCT4044 with the latest setup:
 
+<figure>
+<img src="/assets/img/spatialsound/room1.jpg" width = "100%" align="center" />
+</figure>
 <img src="https://github.com/MCT-master/Portal/blob/master/img/spatialsound/room1.jpg" />
 
 <img src="https://github.com/MCT-master/Portal/blob/master/img/spatialsound/room2.jpg" />
