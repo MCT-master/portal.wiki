@@ -4,11 +4,11 @@ The TotalMix workspace file can be [download via this link.](https://github.com/
 
 <img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/oslo_diagram.jpg" />
 
-<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/pic1_totalmix.png" />
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/pic1_totalmix.jpg" />
 
-<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/pic2_lolasetup.png" />
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/pic2_lolasetup.jpg" />
 
-<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/pic3_lolasetup.png" />
+<img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/pic3_lolasetup.jpg" />
 
 <img src="https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/room1.jpg" />
 
