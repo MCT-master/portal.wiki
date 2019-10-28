@@ -59,13 +59,3 @@
     3. use knob to control save, choose empty slot and give it a name.
 
 <img src="https://github.com/MCT-master/Portal/blob/master/img/spatial10.JPG" />
-
-New Section to be edited during MCT4044 with the latest setup:
-
-<img src="https://github.com/MCT-master/Portal/blob/master/img/room1.jpg" />
-
-<img src="https://github.com/MCT-master/Portal/blob/master/img/room2.jpg" />
-
-<img src="https://github.com/MCT-master/Portal/blob/master/img/setup1.jpg" />
-
-<img src="https://github.com/MCT-master/Portal/blob/master/img/totalmix.jpg" />
