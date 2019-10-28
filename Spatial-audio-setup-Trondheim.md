@@ -1,0 +1,1 @@
+![](https://github.com/MCT-master/Portal/blob/master/img/spatial_sound/Spatial_trondheim.png?raw=true)
