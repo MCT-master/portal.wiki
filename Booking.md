@@ -8,7 +8,7 @@ The portal is booked through [TP](tp.uio.no) using a UiO user account. The book 
 
 **Step 2**: browse the calendar organized by weeks, find a free suitable timing and click on it. On the following page you can include more details such as start time and duration. The portal is already set as preferred room. Click on "Show available rooms" (blue button) and then click on "Book" (green button).
 
-**Step 3**: in the description field enter name, email address and the type of portal use (such as 'Cross-campus' (i.e. both room connected), 'UiO only', or 'NTNU only'), then click on "Confirm" (greed button).
+**Step 3**: in the description field enter name, email address and the type of portal use (such as 'Cross-campus' (i.e. both room connected), 'UiO only', or 'NTNU only'), then click on "Confirm" (green button).
 
 In [TP](tp.uio.no) under "show my activity" you can find a summary of the bookings, which can be used also to cancel or modify existing bookings.
 
