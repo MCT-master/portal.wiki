@@ -1,8 +1,18 @@
 # Midas M32
-<img src="https://media.music-group.com/media/PLM/data/images/products/P0B3I/1800Wx1800H/M32_P0B3I_Front_L.png?"></img>
-<a href="http://downloads.music-group.com/documents/midas/M32_M_EN.pdf" target="_blank">Manual</a>
+<img src="https://mediadl.musictribe.com/media/PLM/data/images/products/P0B3I/2000Wx2000H/M32_P0B3I_Front_XL.png"></img>
+<a href="https://mediadl.musictribe.com/media/PLM/data/docs/P0B3I/M32_M_EN.pdf" target="_blank">Manual</a>
 
 **Digital Console for Live and Studio with 40 Input Channels, 32 MIDAS Microphone Preamplifiers and 25 Mix Buses**
+
+
+Mixer Scenes (presets):
+
+[MCT Default Teaching Scene Autumn 2020](https://raw.githubusercontent.com/MCT-master/Portal/master/mct_teaching_20.scn) (Oslo, with Aoom patched into Lola)
+
+[Spatial Audio Scene Autumn 2020](https://raw.githubusercontent.com/MCT-master/Portal/master/SpatialAudio_20.scn) (Oslo)
+
+
+
 
 ## Current setup in the Trondheim portal
 
