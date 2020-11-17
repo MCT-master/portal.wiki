@@ -7,7 +7,7 @@
 
 Mixer Scenes (presets):
 
-[MCT Default Teaching Scene Autumn 2020](https://raw.githubusercontent.com/MCT-master/Portal/master/mct_teaching_20.scn) (Oslo, with Aoom patched into Lola)
+[MCT Default Teaching Scene Autumn 2020](https://raw.githubusercontent.com/MCT-master/Portal/master/mct_teaching_20.scn) (Oslo, with Zoom patched into Lola)
 
 [Spatial Audio Scene Autumn 2020](https://raw.githubusercontent.com/MCT-master/Portal/master/SpatialAudio_20.scn) (Oslo)
 
