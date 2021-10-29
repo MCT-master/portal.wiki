@@ -10,5 +10,5 @@ The remote participants need a Zoom link in order to join the class.
 [Setup diagram](https://drive.google.com/file/d/1uQR2PAqdoLPE0C8Zxz8jMh_Qdn7s93GV/view?usp=sharing)
 
 **Technologies**
-The ATEM mini serves as a controller that allows the teacher to switch between 2 camera views. On the ATEM mini, two cameras were connected. In addition, the ATEM mini is connected to Blackmagic.
+The ATEM mini serves as a controller that allows the teacher to switch between 2 camera views. On the ATEM mini, it connected with two cameras. In addition, the ATEM mini is connected to Blackmagic.
 The Blackmagic serves as an adaptor that connects the HDMI matrix and Main Zoom box in the UiO Portal.
