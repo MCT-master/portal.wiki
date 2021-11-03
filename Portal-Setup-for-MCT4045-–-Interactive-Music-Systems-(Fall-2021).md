@@ -14,3 +14,5 @@ In the Interactive Music Systems module, there were 2 remote participants from N
 ## **Technologies**
 The ATEM mini serves as a controller that allows the teacher to switch between 2 camera views. On the ATEM mini, it connected with two cameras. In addition, the ATEM mini is connected to Blackmagic.
 The Blackmagic serves as an adaptor that connects the HDMI matrix and Main Zoom box in the UiO Portal.
+
+Note: Because of problems with the Midas mixer, the Trondheim side of this course was only able to participate via the stand-alone Logitech Zoom setup. This unfortunately meant that, while Trondheim was able to have two switchable camera views (one traditional view of the students and one close-up camera for viewing the students' hands), the set-up for both audio in out was limited to the Logitech base unit.
