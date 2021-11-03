@@ -9,6 +9,7 @@ In the Interactive Music Systems module, there were 2 remote participants from N
 ## **Setup diagram** 
 [Setup diagram](https://drive.google.com/file/d/1uQR2PAqdoLPE0C8Zxz8jMh_Qdn7s93GV/view?usp=sharing)
 ![](https://drive.google.com/file/d/1uQR2PAqdoLPE0C8Zxz8jMh_Qdn7s93GV/view?usp=sharing)
+![Setup diagram](https://github.com/MCT-master/portal/blob/9b7171bdf6753c301097457883347296dcb56054/IMS_Fall2021_diagram.jpeg)
 
 
 ## **Technologies**
