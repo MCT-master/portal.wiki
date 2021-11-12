@@ -1,7 +1,7 @@
 ## **Task:**
-In the Interactive Music Systems module, there were 2 remote participants from NTNU and 5 local participants at UiO. This course required 2 different angles of the camera display. The first one was the general view of the class at UiO. The second one was the close-up view to display hardware that the teacher taught in class. In this case, the hardware was a [Bela board](https://bela.io/).
+In the Interactive Music Systems module, there were 2 remote participants from NTNU and 5 local participants at UiO. This course required 2 different angles of the camera display. The first one was the general view of the class at UiO. The second one was the close-up view to display hardware that the teacher handled and taught in class. In this case, the hardware was a [Bela board](https://bela.io/).
 
-## **Users' requirements**
+## **User requirements**
 * The teacher needed a controller in order to change the camera view from his Macbook.
 * The participants at UiO needed seats.
 * The remote participants needed a Zoom link in order to join the class.
